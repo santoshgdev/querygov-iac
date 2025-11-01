@@ -191,6 +191,14 @@ wheels = [
 ]
 
 [[package]]
+name = "pulumi-automation"
+version = "0.1.0"
+source = { registry = "https://pypi.org/simple" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/cb/b2/89c4559078cfc5183956414dfc03ffec20c080be6c41e05297dedc456d58/pulumi_automation-0.1.0-py3-none-any.whl", hash = "sha256:7dd96b2144ba88e0ed830282a3a5c02f58cf73995c67a12692f0da71453686cd", size = 5532, upload-time = "2022-01-22T19:23:43.763Z" },
+]
+
+[[package]]
 name = "pulumi-aws"
 version = "7.10.0"
 source = { registry = "https://pypi.org/simple" }
@@ -246,6 +254,7 @@ source = { virtual = "." }
 dependencies = [
     { name = "black" },
     { name = "pulumi" },
+    { name = "pulumi-automation" },
     { name = "pulumi-aws" },
 ]
 
@@ -253,6 +262,7 @@ dependencies = [
 requires-dist = [
     { name = "black", specifier = ">=25.9.0" },
     { name = "pulumi", specifier = ">=3.0.0,<4.0.0" },
+    { name = "pulumi-automation", specifier = ">=0.1.0" },
     { name = "pulumi-aws", specifier = ">=7.10.0" },
 ]
 
